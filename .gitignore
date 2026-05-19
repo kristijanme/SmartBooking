@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.log
+appsettings.Development.json
+.dotnet/
+.dotnet-tools/
+.nuget/
+
+# Node
+node_modules/
+dist/
+.env
+frontend/.npm-cache/
+
+# IDE / OS
+.vs/
+.vscode/
+*.suo
+.DS_Store
+Thumbs.db

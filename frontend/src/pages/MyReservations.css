@@ -1,0 +1,58 @@
+.my-reservations { padding: 60px 0 80px; }
+
+.page-header { margin-bottom: 40px; }
+.page-header h1 { font-size: 40px; font-weight: 400; margin-bottom: 8px; }
+.page-header p { color: var(--muted); }
+
+.reservation-section { margin-bottom: 48px; }
+.reservation-section h2 { font-size: 20px; font-weight: 500; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+
+.reservations-grid { display: flex; flex-direction: column; gap: 16px; }
+
+.reservation-card {
+  display: grid; grid-template-columns: 160px 1fr;
+  overflow: hidden;
+}
+
+.res-image { height: 100%; min-height: 140px; }
+.res-image img { width: 100%; height: 100%; object-fit: cover; }
+
+.res-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+
+.res-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+
+.res-name { font-family: var(--font-display); font-size: 18px; font-weight: 400; }
+.res-name:hover { color: var(--terracotta); }
+
+.res-location {
+  display: flex; align-items: center; gap: 4px;
+  font-size: 12px; color: var(--muted); margin-top: 3px;
+}
+
+.res-dates {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--cream); border-radius: 8px; padding: 12px 16px;
+}
+.date-block { display: flex; flex-direction: column; gap: 2px; }
+.date-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0; color: var(--muted); }
+.date-value { font-size: 14px; font-weight: 500; }
+.date-arrow {
+  width: 22px; height: 1px; background: var(--muted); opacity: 0.55;
+  position: relative; flex: 0 0 22px;
+}
+.date-arrow::after {
+  content: ""; position: absolute; right: 0; top: -3px;
+  width: 7px; height: 7px; border-top: 1px solid var(--muted); border-right: 1px solid var(--muted);
+  transform: rotate(45deg);
+}
+
+.res-notes { font-size: 13px; color: var(--muted); font-style: italic; }
+
+.res-footer { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+.res-total { font-family: var(--font-display); font-size: 20px; font-weight: 600; }
+
+@media (max-width: 600px) {
+  .reservation-card { grid-template-columns: 1fr; }
+  .res-image { height: 180px; }
+  .res-dates { flex-wrap: wrap; gap: 12px; }
+}
